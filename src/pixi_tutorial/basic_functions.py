@@ -16,3 +16,6 @@ def is_even(n: int) -> bool:
     if not isinstance(n, int):
         raise TypeError(f"Expected int, got {type(n).__name__}")
     return n % 2 == 0
+
+def subtract(a: float, b: float) -> float:
+    return a - b

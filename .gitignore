@@ -1,1 +1,7 @@
-.idea/
+.idea/# pixi environments
+.pixi/*
+!.pixi/config.toml
+.*/__pycache
+__pycache__/
+src/pixi_tutorial.egg-info/
+.gitattributes

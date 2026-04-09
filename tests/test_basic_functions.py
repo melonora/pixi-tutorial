@@ -1,7 +1,7 @@
 """Tests for math_utils module."""
 
 import pytest
-from pixi_tutorial import add, multiply, is_even
+from pixi_tutorial.basic_functions import add, multiply, is_even
 
 
 def test_add_integers():
